@@ -1,0 +1,57 @@
+/* English: Style for applied job items */
+.job-applied-highlight {
+    background-color: #d4edda !important; /* Light green background */
+    border: 3px solid #000000 !important;
+    position: relative;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* English: Badge for the applied text and date */
+.applied-badge {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 2px 8px;
+    font-size: 0.85em;
+    border-radius: 4px;
+    margin-top: 5px;
+    font-weight: bold;
+    border: 3px solid #000000 !important;
+    border-radius: 10px;
+}
+
+/* English: Floating status menu */
+#yuval-tracker-status-menu {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 99999;
+    background-color: #000000;
+    color: #ffffff;
+    border: 2px solid #28a745;
+    padding: 12px 18px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    direction: rtl; /* Alignment for Hebrew text */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* English: Close button for the menu */
+#yuval-tracker-close-btn {
+    background: none;
+    border: none;
+    color: #ff4d4d;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 0 5px;
+}
+
+#yuval-tracker-close-btn:hover {
+    color: #ff1a1a;
+}
